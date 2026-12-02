@@ -276,7 +276,7 @@ export const mockData = {
         },
         {
           "id": "site-1796182133131",
-          "name": "域名管理",
+          "name": "SpaceShip",
           "url": "https://www.spaceship.com/",
           "description": "970598.xyz",
           "icon": "https://www.faviconextractor.com/favicon/www.spaceship.com"
