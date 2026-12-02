@@ -273,6 +273,13 @@ export const mockData = {
           "url": "https://www.dnshe.com/",
           "description": "域名管理",
           "icon": "https://www.faviconextractor.com/favicon/www.dnshe.com"
+        },
+        {
+          "id": "site-1796182133131",
+          "name": "域名管理",
+          "url": "https://www.spaceship.com/",
+          "description": "970598.xyz",
+          "icon": "https://www.faviconextractor.com/favicon/www.spaceship.com"
         }
       ]
     },
