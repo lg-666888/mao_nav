@@ -166,6 +166,13 @@ export const mockData = {
           "url": "https://mail.lg999.us.ci",
           "description": "admin@lg999.us.ci",
           "icon": "https://www.faviconextractor.com/favicon/mail.lg999.us.ci"
+        },
+        {
+          "id": "site-1796351426458",
+          "name": "IPTV 播放器下载",
+          "url": "https://github.com/cqshushu/iptv-player/releases/",
+          "description": "IPTV app",
+          "icon": "https://www.faviconextractor.com/favicon/github.com"
         }
       ]
     },
