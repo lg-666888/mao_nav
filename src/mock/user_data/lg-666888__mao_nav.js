@@ -173,6 +173,13 @@ export const mockData = {
           "url": "https://github.com/cqshushu/iptv-player/releases/",
           "description": "IPTV app",
           "icon": "https://www.faviconextractor.com/favicon/github.com"
+        },
+        {
+          "id": "site-1796610704564",
+          "name": "开源工具合集",
+          "url": "https://cloudflare.chuhai.tools",
+          "description": "",
+          "icon": ""
         }
       ]
     },
