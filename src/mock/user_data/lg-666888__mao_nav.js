@@ -180,6 +180,13 @@ export const mockData = {
           "url": "https://cloudflare.chuhai.tools",
           "description": "",
           "icon": ""
+        },
+        {
+          "id": "site-1796626067851",
+          "name": "节点",
+          "url": "https://trojan.lg110.ccwu.cc/",
+          "description": "trojan111",
+          "icon": "https://www.faviconextractor.com/favicon/trojan.lg110.ccwu.cc"
         }
       ]
     },
