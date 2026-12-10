@@ -187,6 +187,13 @@ export const mockData = {
           "url": "https://trojan.lg110.ccwu.cc/",
           "description": "trojan111",
           "icon": "https://www.faviconextractor.com/favicon/trojan.lg110.ccwu.cc"
+        },
+        {
+          "id": "site-1796895655669",
+          "name": "whisper",
+          "url": "https://www.lg110.cc.cd/",
+          "description": "录音转文字",
+          "icon": "https://www.faviconextractor.com/favicon/www.lg110.cc.cd"
         }
       ]
     },
