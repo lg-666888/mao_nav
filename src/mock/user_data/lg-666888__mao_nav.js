@@ -149,7 +149,7 @@ export const mockData = {
         {
           "id": "site-1794726516251",
           "name": "搞机工具箱",
-          "url": "https://www.lg110.cc.cd/",
+          "url": "https://gjgj.lg110.cc.cd/",
           "description": "",
           "icon": "https://www.faviconextractor.com/favicon/www.lg110.cc.cd"
         },
