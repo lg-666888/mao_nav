@@ -315,6 +315,13 @@ export const mockData = {
           "url": "https://www.spaceship.com/",
           "description": "970598.xyz",
           "icon": "https://www.faviconextractor.com/favicon/www.spaceship.com"
+        },
+        {
+          "id": "site-1797432155200",
+          "name": "域名注册管理",
+          "url": "https://yunamo.com",
+          "description": "lgx.loc.cc",
+          "icon": "https://www.faviconextractor.com/favicon/yunamo.com"
         }
       ]
     },
