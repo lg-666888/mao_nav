@@ -201,6 +201,13 @@ export const mockData = {
           "url": "https://www.lgpan.cc.cd/",
           "description": "admin",
           "icon": "https://www.faviconextractor.com/favicon/www.lgpan.cc.cd"
+        },
+        {
+          "id": "site-1797478059865",
+          "name": "BentoPDF",
+          "url": "https://pdf.lgx.loc.cc/zh/",
+          "description": "PDF工具",
+          "icon": "https://www.faviconextractor.com/favicon/pdf.lgx.loc.cc"
         }
       ]
     },
