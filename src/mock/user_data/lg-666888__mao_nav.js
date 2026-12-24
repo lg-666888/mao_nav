@@ -198,7 +198,7 @@ export const mockData = {
         {
           "id": "site-1797403541797",
           "name": "我的网盘",
-          "url": "https://www.lgpan.cc.cd/",
+          "url": "https://lgpan.cc.cd/",
           "description": "admin",
           "icon": "https://www.faviconextractor.com/favicon/www.lgpan.cc.cd"
         },
