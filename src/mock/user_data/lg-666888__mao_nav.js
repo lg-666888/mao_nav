@@ -208,6 +208,13 @@ export const mockData = {
           "url": "https://pdf.lgx.loc.cc/zh/",
           "description": "PDF工具",
           "icon": "https://www.faviconextractor.com/favicon/pdf.lgx.loc.cc"
+        },
+        {
+          "id": "site-1798705699414",
+          "name": "CF工具",
+          "url": "https://tool.lgx.loc.cc",
+          "description": "",
+          "icon": "https://www.faviconextractor.com/favicon/tool.lgx.loc.cc"
         }
       ]
     },
